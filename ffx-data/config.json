@@ -29,22 +29,22 @@
         {
           "label": "1X Weekly Lite",
           "name": "1X Weekly Lite",
-          "price": 12
+          "price": 35
         },
         {
           "label": "2X Weekly Lite",
           "name": "2X Weekly Lite",
-          "price": 80
+          "price": 70
         },
         {
           "label": "3X Weekly Lite",
           "name": "3X Weekly Lite",
-          "price": 120
+          "price": 105
         },
         {
           "label": "5X Weekly Lite",
           "name": "5X Weekly Lite",
-          "price": 200
+          "price": 175
         }
       ]
     }
