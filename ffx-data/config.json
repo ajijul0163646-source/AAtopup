@@ -71,6 +71,80 @@
           "price": 1700
         }
       ]
+    },
+    "uid": {
+      "packages": [
+        {
+          "label": "WEEKLY",
+          "name": "WEEKLY",
+          "price": 148
+        },
+        {
+          "label": "MONTHLY",
+          "name": "MONTHLY",
+          "price": 775
+        },
+        {
+          "label": "25 Diamond",
+          "name": "25 Diamond",
+          "price": 21
+        },
+        {
+          "label": "50 Diamond",
+          "name": "50 Diamond",
+          "price": 36
+        },
+        {
+          "label": "115 Diamond",
+          "name": "115 Diamond",
+          "price": 78
+        },
+        {
+          "label": "240 Diamond",
+          "name": "240 Diamond",
+          "price": 156
+        },
+        {
+          "label": "355 Diamond",
+          "name": "355 Diamond",
+          "price": 235
+        },
+        {
+          "label": "480 Diamond",
+          "name": "480 Diamond",
+          "price": 310
+        },
+        {
+          "label": "610 Diamond",
+          "name": "610 Diamond",
+          "price": 390
+        },
+        {
+          "label": "850 Diamond",
+          "name": "850 Diamond",
+          "price": 550
+        },
+        {
+          "label": "1240 Diamond",
+          "name": "1240 Diamond",
+          "price": 800
+        },
+        {
+          "label": "2530 Diamond",
+          "name": "2530 Diamond",
+          "price": 1600
+        },
+        {
+          "label": "5060 Diamond",
+          "name": "5060 Diamond",
+          "price": 3210
+        },
+        {
+          "label": "10120 Diamond",
+          "name": "10120 Diamond",
+          "price": 6430
+        }
+      ]
     }
   },
   "texts": null
