@@ -6,7 +6,20 @@
     "banner-1798441059945-6215.jpg",
     "banner-1798441108035-6765.jpg"
   ],
-  "quick": null,
+  "quick": [
+    {
+      "label": "Telegram",
+      "url": "https://t.me/Ajijil7262"
+    },
+    {
+      "label": "Join Group",
+      "url": ""
+    },
+    {
+      "label": "YouTube",
+      "url": ""
+    }
+  ],
   "images": {
     "pop": "img-pop-1798441161316.jpg"
   },
