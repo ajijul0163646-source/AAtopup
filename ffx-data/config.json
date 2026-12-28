@@ -7,7 +7,9 @@
     "banner-1798441108035-6765.jpg"
   ],
   "quick": null,
-  "images": null,
+  "images": {
+    "pop": "img-pop-1798441161316.jpg"
+  },
   "prod": null,
   "texts": null
 }
