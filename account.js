@@ -1,7 +1,7 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (RRR TOPUP)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "RRR TOPUP";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
