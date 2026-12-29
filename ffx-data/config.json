@@ -1,5 +1,5 @@
 {
-  "logo": null,
+  "logo": "logo-1798541335119.jpg",
   "ffBanner": null,
   "banners": [
     "banner-1798440890404-530.jpg",
@@ -24,30 +24,6 @@
     "pop": "img-pop-1798441161316.jpg"
   },
   "prod": {
-    "wl": {
-      "packages": [
-        {
-          "label": "1X Weekly Lite",
-          "name": "1X Weekly Lite",
-          "price": 36
-        },
-        {
-          "label": "2X Weekly Lite",
-          "name": "2X Weekly Lite",
-          "price": 72
-        },
-        {
-          "label": "3X Weekly Lite",
-          "name": "3X Weekly Lite",
-          "price": 108
-        },
-        {
-          "label": "5X Weekly Lite",
-          "name": "5X Weekly Lite",
-          "price": 180
-        }
-      ]
-    },
     "ff": {
       "packages": [
         {
@@ -182,6 +158,30 @@
           "label": "3X WEEKLY+1X MONTHLY",
           "name": "3X WEEKLY+1X MONTHLY",
           "price": 1235
+        }
+      ]
+    },
+    "wl": {
+      "packages": [
+        {
+          "label": "1X Weekly Lite",
+          "name": "1X Weekly Lite",
+          "price": 36
+        },
+        {
+          "label": "2X Weekly Lite",
+          "name": "2X Weekly Lite",
+          "price": 72
+        },
+        {
+          "label": "3X Weekly Lite",
+          "name": "3X Weekly Lite",
+          "price": 108
+        },
+        {
+          "label": "5X Weekly Lite",
+          "name": "5X Weekly Lite",
+          "price": 180
         }
       ]
     },
