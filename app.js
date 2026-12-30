@@ -1,0 +1,8 @@
+const $=s=>document.querySelector(s);
+async function api(url,opts={}){const r=await fetch(url,{headers:{"Content-Type":"application/json"},...opts});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||"Request failed");return d}
+async function loadProducts(){const ps=await api("/api/products");$("#products").innerHTML=ps.map(p=>`<div class="product"><b>💎 ${p.diamonds} Diamonds</b><p>${p.title}</p><span>৳ ${p.price}</span></div>`).join("");$("#packageSelect").innerHTML=ps.map(p=>`<option value="${p.id}">${p.title} — ৳${p.price}</option>`).join("")}
+async function who(){const d=await api("/api/me");if(d.user){$("#whoami").textContent=`Logged in: ${d.user.email} (${d.user.role})`;}else{$("#whoami").textContent="লগইন করা নেই";}}
+$("#loginForm").addEventListener("submit",async e=>{e.preventDefault();try{await api("/api/login",{method:"POST",body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});await who();alert("Login successful");}catch(x){alert(x.message)}});
+$("#logoutBtn").onclick=async()=>{await api("/api/logout",{method:"POST"});await who()};
+$("#orderForm").addEventListener("submit",async e=>{e.preventDefault();try{const d=await api("/api/orders",{method:"POST",body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});$("#orderMessage").textContent=`অর্ডার #${d.order.id} তৈরি হয়েছে। পেমেন্ট যাচাইয়ের পর ডেলিভারি হবে।`; }catch(x){$("#orderMessage").textContent=x.message}});
+(async()=>{try{await loadProducts();await who();const s=await api("/api/admin/settings").catch(()=>null);if(s?.site){$("#brandName").textContent=s.site.siteName||"Free Fire Top-Up";$("#announcement").textContent=s.site.announcement||""}}catch(e){console.error(e)}})();

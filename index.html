@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Fire Top-Up</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="brand">🔥 <span id="brandName">Free Fire Top-Up</span></div><nav><a href="/">হোম</a><a href="/admin.html">অ্যাডমিন</a><button id="logoutBtn" class="ghost hidden">লগআউট</button></nav></header>
+<main class="wrap">
+<section class="hero"><div><span class="eyebrow">FAST • SAFE • EASY</span><h1>Free Fire Diamond Top-Up</h1><p id="announcement">আপনার Player UID দিয়ে প্যাকেজ নির্বাচন করুন।</p></div><div class="diamond">💎</div></section>
+<section class="panel"><h2>Diamond প্যাকেজ</h2><div id="products" class="products"></div></section>
+<section class="panel"><h2>অর্ডার করতে লগইন করুন</h2><div id="loginBox" class="login-grid">
+<form id="loginForm"><label>ইমেইল<input name="email" type="email" required></label><label>পাসওয়ার্ড<input name="password" type="password" required></label><button>লগইন</button></form>
+<div><p>Google দিয়ে লগইন</p><a class="google" href="/auth/google">Google Login</a></div></div><p id="whoami"></p></section>
+<section class="panel"><h2>অর্ডার তৈরি</h2><form id="orderForm" class="order-grid">
+<label>প্যাকেজ<select name="productId" id="packageSelect" required></select></label>
+<label>Free Fire Player UID<input name="playerUid" inputmode="numeric" pattern="[0-9]{5,20}" required placeholder="Player UID"></label>
+<label>Player Name (ঐচ্ছিক)<input name="playerName"></label>
+<label>ডেলিভারি পদ্ধতি<select name="deliveryMethod"><option value="manual">Manual</option><option value="automatic">Automatic API</option></select></label>
+<label>পেমেন্ট পদ্ধতি<select name="paymentMethod"><option value="bkash">বিকাশ</option><option value="nagad">নগদ</option><option value="rocket">রকেট</option><option value="manual">অ্যাডমিনের নির্দেশনা</option></select></label>
+<button>অর্ডার তৈরি করুন</button></form><p class="muted">নোট: এই starter-এ অর্ডার তৈরি হয়; লাইভ পেমেন্ট গেটওয়ে চালু করতে অনুমোদিত মার্চেন্ট API সংযোগ প্রয়োজন।</p><p id="orderMessage"></p></section>
+</main><script src="/app.js"></script></body></html>
