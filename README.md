@@ -1,50 +1,24 @@
-# Free Fire Top-Up Super Admin (Starter)
+# AAtopup Super Admin
 
-Node.js + Express + PostgreSQL starter with:
-- Super admin login (seeded from `ADMIN_EMAIL` / `ADMIN_PASSWORD`)
-- Optional Google OAuth login
-- Diamond package CRUD
-- Customer listing and block/balance controls
-- Orders, payment verification by admin, manual completion and automatic provider adapter
-- Site, delivery and payment display settings
-- Admin activity log
-- Render deployment blueprint
+## এতে যা আছে
+- Admin login (bcrypt password hash, session, login rate limit)
+- Dashboard sales/order counts
+- Diamond package add/disable
+- Order list and status updates
+- Customer create/block/unblock
+- Payment number and site settings
+- Activity logs
 
-## Important limitations before going live
-This is a complete starter project, not a ready-made merchant account:
-1. **bKash/Nagad/Rocket live payment is not activated.** Add the current official merchant checkout API and verify callbacks/signatures server-side. Never mark an order paid based only on a customer screenshot or browser request.
-2. **Automatic top-up provider API is generic.** Adapt `deliverAutomatic()` in `server.js` to the exact API documentation and response/signature rules of your authorized provider. Keep automatic delivery disabled until tested.
-3. Google login needs OAuth credentials and the exact callback URL registered in Google Cloud.
-4. This starter uses PostgreSQL. Do not use ephemeral local SQLite storage on Render for production orders.
+## Render-এ চালানো
+1. Render-এ একটি PostgreSQL database তৈরি করুন এবং Internal Database URL কপি করুন।
+2. এই ফোল্ডার GitHub repository-তে আপলোড করুন।
+3. Render Web Service তৈরি/আপডেট করুন: Build Command `npm install`, Start Command `npm start`।
+4. Environment Variables-এ `.env.example`-এর মানগুলো দিন। `DATABASE_URL`-এ Render-এর database URL দিন।
+5. `SESSION_SECRET`-এ কমপক্ষে 32 অক্ষরের random secret দিন। `ADMIN_EMAIL` ও `ADMIN_PASSWORD` নিজের শক্তিশালী তথ্য দিয়ে দিন।
+6. Deploy হওয়ার পর `/` খুলে Admin Login করুন।
 
-## Local setup
-1. Install Node.js 20+ and PostgreSQL.
-2. Copy `.env.example` to `.env`.
-3. Set `DATABASE_URL`, `SESSION_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, and `BASE_URL`.
-4. Run:
-   ```bash
-   npm install
-   npm start
-   ```
-5. Open `http://localhost:3000`, log in with the admin credentials, then open `/admin.html`.
-
-## Google OAuth
-In Google Cloud Console create an OAuth Web application. Add:
-- Authorized JavaScript origin: your `BASE_URL`
-- Authorized redirect URI: `${BASE_URL}/auth/google/callback`
-
-Set `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, and `GOOGLE_CALLBACK_URL`.
-
-## Render deployment
-- Create a PostgreSQL database and a Node web service.
-- Use `npm install` as build command and `npm start` as start command.
-- Add all required environment variables from `.env.example`.
-- Set `BASE_URL` and Google callback URL to your real Render service URL.
-- Keep `SESSION_SECRET` and admin password private.
-
-## Security notes
-- Change all secrets before deployment.
-- Use HTTPS.
-- Restrict admin access and rotate credentials if exposed.
-- Add CSRF protection, email verification, password reset, provider-specific payment callback verification, backups and monitoring before handling real customer funds.
-- Never put API secrets in frontend JavaScript or public repository files.
+## গুরুত্বপূর্ণ সীমাবদ্ধতা
+এটি একটি আলাদা starter admin backend। আপনার বর্তমান AAtopup customer website, তার database schema, existing login/order/payment routes-এর সঙ্গে স্বয়ংক্রিয়ভাবে যুক্ত নয়। সংযুক্ত করতে বর্তমান `server.js` এবং database schema অনুযায়ী route ও table mapping করতে হবে।
+Automatic Free Fire top-up এখানে ইচ্ছাকৃতভাবে placeholder: প্রতিটি provider-এর API URL, authentication, request body, signature এবং response format আলাদা। provider-এর official API documentation না পাওয়া পর্যন্ত কোনো বাস্তব top-up request পাঠানো হবে না।
+Payment gateway verification-ও স্বয়ংক্রিয় নয়; আপাতত admin order status হাতে আপডেট করে।
+Production-এ deploy করার আগে backup, HTTPS, access policy, CSRF review এবং provider integration পরীক্ষা করুন।
