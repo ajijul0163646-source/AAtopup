@@ -21,13 +21,13 @@
     }
   ],
   "images": {
-    "pop": "img-pop-1798541621654.jpg",
-    "in": "img-in-1798541965535.jpg",
-    "lu": "img-lu-1798542113413.jpg",
     "uid": "img-uid-1798542184650.jpg",
-    "wl": "img-wl-1798542262017.jpg",
     "wm": "img-wm-1798542375222.jpg",
-    "uc": "img-uc-1798542500228.jpg"
+    "wl": "img-wl-1798542262017.jpg",
+    "lu": "img-lu-1798542113413.jpg",
+    "in": "img-in-1798541965535.jpg",
+    "uc": "img-uc-1798542500228.jpg",
+    "pop": "img-pop-1798541621654.jpg"
   },
   "prod": {
     "ff": {
@@ -35,7 +35,7 @@
         {
           "label": "200 FF LIKE- প্রতিদিন ১ আইডিতে ১বার",
           "name": "200 FF LIKE",
-          "price": 20
+          "price": 1
         },
         {
           "label": "3000 FF LIKE- 15 দিন এ পাবেন",
